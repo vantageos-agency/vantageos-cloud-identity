@@ -1,0 +1,12 @@
+tests
+src
+coverage
+tsconfig.json
+tsconfig.build.json
+tsup.config.ts
+vitest.config.ts
+.github
+.gitignore
+*.test.ts
+*.tsbuildinfo
+node_modules
